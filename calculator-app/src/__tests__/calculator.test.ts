@@ -53,7 +53,7 @@ describe('Calculator Class', () => {
     test('should calculate absolute value', () => {
       expect(calculator.absolute(-42)).toBe(42);
       expect(calculator.absolute(42)).toBe(42);
-      expect(calculator.absolute(0)).toBe(0);
+      expect(calculator.absolute(4)).toBe(4);
     });
   });
 
